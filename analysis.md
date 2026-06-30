@@ -43,3 +43,5 @@ The final schema contains four tables:
 - **UserProjects** – manages the many-to-many relationship between users and projects.
 
 The schema enforces referential integrity using primary keys and foreign keys, ensuring consistent and reliable data.
+
+Assignment completed by Harshit Mohanta.
